@@ -1,0 +1,41 @@
+courier,delivery_status,total_orders,percentage_share
+Amazon Logistics,Slight Delay,1060,69.24
+Amazon Logistics,On-Time,234,15.28
+Amazon Logistics,Moderate Delay,162,10.58
+Amazon Logistics,Critical Delay,42,2.74
+Amazon Logistics,Early Delivery,33,2.16
+Blue Dart,Slight Delay,998,68.59
+Blue Dart,On-Time,224,15.4
+Blue Dart,Moderate Delay,166,11.41
+Blue Dart,Critical Delay,45,3.09
+Blue Dart,Early Delivery,22,1.51
+Delhivery,Slight Delay,1385,68.5
+Delhivery,On-Time,319,15.78
+Delhivery,Moderate Delay,216,10.68
+Delhivery,Critical Delay,58,2.87
+Delhivery,Early Delivery,44,2.18
+DTDC,Slight Delay,523,68.55
+DTDC,On-Time,117,15.33
+DTDC,Moderate Delay,84,11.01
+DTDC,Critical Delay,25,3.28
+DTDC,Early Delivery,14,1.83
+Ekart,Slight Delay,1265,69.39
+Ekart,On-Time,262,14.37
+Ekart,Moderate Delay,191,10.48
+Ekart,Critical Delay,55,3.02
+Ekart,Early Delivery,50,2.74
+GATI,Slight Delay,419,70.07
+GATI,On-Time,92,15.38
+GATI,Moderate Delay,55,9.2
+GATI,Critical Delay,20,3.34
+GATI,Early Delivery,12,2.01
+Shiprocket,Slight Delay,388,67.6
+Shiprocket,On-Time,91,15.85
+Shiprocket,Moderate Delay,64,11.15
+Shiprocket,Critical Delay,20,3.48
+Shiprocket,Early Delivery,11,1.92
+XpressBees,Slight Delay,839,70.86
+XpressBees,On-Time,169,14.27
+XpressBees,Moderate Delay,115,9.71
+XpressBees,Early Delivery,32,2.7
+XpressBees,Critical Delay,29,2.45

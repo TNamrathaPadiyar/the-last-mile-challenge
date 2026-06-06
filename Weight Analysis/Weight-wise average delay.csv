@@ -1,0 +1,4 @@
+weight_category,total_orders,avg_delay
+"Heavy (>5kg)",154,2.51
+"Light (<2kg)",8035,2.17
+"Medium (2-5kg)",1762,2.12

@@ -1,0 +1,41 @@
+courier,delivery_status,total_orders
+"Amazon Logistics","Slight Delay",1060
+"Amazon Logistics",On-Time,234
+"Amazon Logistics","Moderate Delay",162
+"Amazon Logistics","Critical Delay",42
+"Amazon Logistics","Early Delivery",33
+"Blue Dart","Slight Delay",998
+"Blue Dart",On-Time,224
+"Blue Dart","Moderate Delay",166
+"Blue Dart","Critical Delay",45
+"Blue Dart","Early Delivery",22
+Delhivery,"Slight Delay",1385
+Delhivery,On-Time,319
+Delhivery,"Moderate Delay",216
+Delhivery,"Critical Delay",58
+Delhivery,"Early Delivery",44
+DTDC,"Slight Delay",523
+DTDC,On-Time,117
+DTDC,"Moderate Delay",84
+DTDC,"Critical Delay",25
+DTDC,"Early Delivery",14
+Ekart,"Slight Delay",1265
+Ekart,On-Time,262
+Ekart,"Moderate Delay",191
+Ekart,"Critical Delay",55
+Ekart,"Early Delivery",50
+GATI,"Slight Delay",419
+GATI,On-Time,92
+GATI,"Moderate Delay",55
+GATI,"Critical Delay",20
+GATI,"Early Delivery",12
+Shiprocket,"Slight Delay",388
+Shiprocket,On-Time,91
+Shiprocket,"Moderate Delay",64
+Shiprocket,"Critical Delay",20
+Shiprocket,"Early Delivery",11
+XpressBees,"Slight Delay",839
+XpressBees,On-Time,169
+XpressBees,"Moderate Delay",115
+XpressBees,"Early Delivery",32
+XpressBees,"Critical Delay",29
